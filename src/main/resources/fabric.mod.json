@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "implants",
+  "version": "${version}",
+  "name": "Cyber Implants",
+  "description": "Cyberpunk-style implants: a dedicated implant slot in the player inventory.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.kaloed.implants.Implants"]
+  },
+  "mixins": ["implants.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

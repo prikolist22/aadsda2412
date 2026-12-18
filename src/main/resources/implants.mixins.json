@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.kaloed.implants.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerScreenHandlerMixin"
+  ],
+  "client": [
+    "client.HandledScreenAccessor",
+    "client.InventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
